@@ -18,7 +18,7 @@ Each part consists of two functions one to create the GUI and accept the inputs 
 
 *** 
 
-![interp_mont_function_chart](/uploads/c3f5bf1628762db162d5f61df8f44514/interp_mont_function_chart.png)
+![interp_mont_function_chart](https://i.imgur.com/Nh6SoUq.png)
 
 *** 
 **eegplugin_interp_mont**
