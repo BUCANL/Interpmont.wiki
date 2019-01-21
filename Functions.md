@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Introduction  
 This plugin uses a multitude of functions and their descriptions can be found below.
 You can find more information about the particular inputs and outputs as well how to call the function in  the function help descriptions found by running the help command:
