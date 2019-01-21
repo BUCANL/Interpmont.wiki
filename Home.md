@@ -29,5 +29,3 @@ GNU General Public License for more details.*
 along with this program (LICENSE.txt file in the root directory); if not, write to the Free Software
 Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA*
 
-[ :arrow_up: Top of Page](https://git.sharcnet.ca/bucanl_eeglab_extensions/interp_mont/wikis/home)
-
