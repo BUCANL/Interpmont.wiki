@@ -1,5 +1,5 @@
 # Interpmont  
-The Interpmont extension for EEGLAB provides tools for warping EEG.chanlocs coordinates to the surface of locations in an EEGLAB recognized coordinate file. It also provides tool for interpolating sites in a loaded dataset to sites in a coordinate file as well as rereferencing a loaded dataset to the average signal of interpolated sites in a coordinate file. As such, it is used as an integral part of the [lossless pipeline](https://git.sharcnet.ca/bucanl_pipelines/bids_lossless_eeg).
+The Interpmont extension for EEGLAB provides tools for warping EEG.chanlocs coordinates to the surface of locations in an EEGLAB recognized coordinate file. It also provides tool for interpolating sites in a loaded dataset to sites in a coordinate file as well as rereferencing a loaded dataset to the average signal of interpolated sites in a coordinate file. As such, it is used as an integral part of the [lossless pipeline](https://github.com/BUCANL).
 
 A video tutorial of interactive used can be found [here](https://www.youtube.com/watch?v=Q8qYxNvz_OQ).
 
